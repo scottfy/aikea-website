@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIKEA 智慧家庭攝影機｜你的家，只有你才看得見</title>
+    <style>
+        /* 基礎重置與排版 */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: "PingFang TC", "Helvetica Neue", Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; background-color: #fafafa; }
+        h1, h2, h3 { color: #222; margin-bottom: 1rem; }
+        p { margin-bottom: 1rem; }
+        a { text-decoration: none; color: inherit; }
+        
+        /* 導覽列 */
+        header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #2c3e50; }
+        nav gap: 1.5rem; display: flex; }
+        nav a { font-weight: 500; color: #555; }
+        nav a:hover { color: #3498db; }
+
+        /* 按鈕樣式 */
+        .btn { display: inline-block; padding: 0.8rem 1.5rem; border-radius: 5px; font-weight: bold; transition: 0.3s; text-align: center; }
+        .btn-primary { background: #3498db; color: #fff; }
+        .btn-primary:hover { background: #2980b9; }
+        .btn-secondary { background: #ecf0f1; color: #333; }
+        .btn-secondary:hover { background: #bdc3c7; }
+
+        /* 區塊共用設定 */
+        section { padding: 5rem 5%; max-width: 1200px; margin: 0 auto; }
+        .text-center { text-align: center; }
+
+        /* 英雄區塊 */
+        .hero { background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%); text-align: center; padding: 6rem 5%; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.2rem; color: #666; max-width: 800px; margin: 0 auto 2rem; }
+        .hero .btn-group { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+
+        /* 網格系統 (用於技術與應用) */
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .card { background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .card h3 { color: #3498db; margin-bottom: 1rem; }
+
+        /* 比較表格 */
+        .table-container { overflow-x: auto; margin-top: 2rem; }
+        table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-radius: 10px; overflow: hidden; }
+        th, td { padding: 1.2rem; text-align: left; border-bottom: 1px solid #eee; }
+        th { background-color: #f8f9fa; font-weight: bold; color: #2c3e50; }
+        tr:last-child td { border-bottom: none; }
+        tr:hover { background-color: #fdfdfd; }
+
+        /* 頁尾 */
+        footer { background: #2c3e50; color: #ecf0f1; text-align: center; padding: 4rem 5%; }
+        footer .footer-links { display: flex; justify-content: center; gap: 1.5rem; margin-top: 2rem; font-size: 0.9rem; color: #bdc3c7; }
+        
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 1rem; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AIKEA</div>
+        <nav>
+            <a href="#core">核心技術</a>
+            <a href="#cases">生活應用</a>
+            <a href="#specs">產品規格</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>捕捉生活的美好，把隱私安心鎖在家。</h1>
+        <p>AIKEA 智慧家庭攝影機。搭載業界頂級的「本地端 AI 運算」技術，無需上傳雲端，為您守護毛孩、看顧寶寶與長輩。簡單設定，絕對安全，隱私第一。</p>
+        <div class="btn-group">
+            <a href="#" class="btn btn-primary">立即打造安心家庭</a>
+            <a href="#problem" class="btn btn-secondary">了解更多</a>
+        </div>
+    </div>
+
+    <section id="problem" class="text-center">
+        <h2>為什麼你需要一台「不依賴雲端」的攝影機？</h2>
+        <p style="max-width: 800px; margin: 0 auto; color: #555;">傳統的智慧攝影機雖然方便，但總是將您家中最私密的影像上傳至遙遠的雲端伺服器。這意味著連線延遲、月費訂閱，以及令人擔憂的資料外洩風險。</p>
+        <br>
+        <h3 style="color: #2c3e50;">AIKEA 的承諾：資料不出門，智慧零延遲。</h3>
+        <p style="max-width: 800px; margin: 0 auto; color: #555;">我們相信，真正的安全是不妥協的隱私。AIKEA 將強大的 AI 大腦直接內建在攝影機中，所有的影像辨識與分析都在「本地端」完成。沒有雲端備份，沒有駭客窺探，您的家，只有您和您授權的家人看得見。</p>
+    </section>
+
+    <section id="core" style="background: #fff;">
+        <h2 class="text-center" style="margin-bottom: 3rem;">頂尖科技，化為最溫柔的守護</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>⚡ 本地端 AI 運算 (Edge AI)</h3>
+                <p>毫秒級的反應速度。因為不需要等待雲端傳輸，AIKEA 能在事件發生的第一秒給予您通知。</p>
+            </div>
+            <div class="card">
+                <h3>🔒 軍規級加密傳輸</h3>
+                <p>當您從手機 App 觀看即時影像時，資料採點對點最高級別加密，確保傳輸過程滴水不漏。</p>
+            </div>
+            <div class="card">
+                <h3>🟢 Powered by NVIDIA</h3>
+                <p>內建 NVIDIA 頂尖運算晶片，讓小巧的攝影機擁有伺服器等級的 AI 辨識能力，精準不誤報。</p>
+            </div>
+            <div class="card">
+                <h3>🦊 Backed by Mozilla</h3>
+                <p>採用 Mozilla 開源安全架構，由全世界的資安專家共同監督，徹底捍衛您的資料自主權。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cases">
+        <h2 class="text-center" style="margin-bottom: 3rem;">為每一種愛，量身打造的智慧雙眼</h2>
+        <div class="grid-4">
+            <div class="card">
+                <h3>🐾 寵物主人</h3>
+                <p>專屬「寵物辨識模式」，自動記錄貓咪跳躍、狗狗歪頭的可愛瞬間，並能監測貓砂盆使用頻率，掌握寶貝健康。</p>
+            </div>
+            <div class="card">
+                <h3>👶 新手父母</h3>
+                <p>提供無延遲的哭聲偵測與危險區域警示。私密影像只留在手機裡，徹底杜絕傳統寶寶監視器遭駭客入侵的噩夢。</p>
+            </div>
+            <div class="card">
+                <h3>👵 關心長輩</h3>
+                <p>針對長輩提供「跌倒偵測」功能。察覺姿態異常將在半秒內自動推播警報給指定家人，不侵犯隱私卻能救命。</p>
+            </div>
+            <div class="card">
+                <h3>💻 科技愛好者</h3>
+                <p>提供完善的本地 API，無雲端綁架、無隱藏後門。輕鬆整合進 Home Assistant 等自有智慧系統，資料由你作主。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs">
+        <h2 class="text-center">一眼看懂 AIKEA 的與眾不同</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>功能特色</th>
+                        <th style="color: #3498db;">AIKEA 智慧攝影機</th>
+                        <th>傳統雲端攝影機</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>影像處理位置</strong></td>
+                        <td>設備本地端 (Local)</td>
+                        <td>雲端伺服器 (Cloud)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>隱私外洩風險</strong></td>
+                        <td>極低 (資料不出門)</td>
+                        <td>高 (可能遭駭客攔截)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>AI 辨識速度</strong></td>
+                        <td>毫秒級 (零延遲)</td>
+                        <td>需等待網路傳輸</td>
+                    </tr>
+                    <tr>
+                        <td><strong>訂閱月費</strong></td>
+                        <td>終身免月費</td>
+                        <td>需持續繳交雲端費用</td>
+                    </tr>
+                    <tr>
+                        <td><strong>核心晶片與架構</strong></td>
+                        <td>NVIDIA 運算 / Mozilla 隱私框架</td>
+                        <td>一般處理器 / 封閉式系統</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="color: #fff; margin-bottom: 1rem;">準備好體驗真正的智慧與安全了嗎？</h2>
+        <p style="margin-bottom: 2rem;">保護家人，不需要犧牲隱私；享受科技，不應該伴隨擔憂。<br>把 AIKEA 帶回家，把隱私留在家。</p>
+        <a href="#" class="btn btn-primary" style="margin-bottom: 2rem;">選購您的 AIKEA</a>
+        <p>© 2026 AIKEA 科技股份有限公司. 保留所有權利。</p>
+        <div class="footer-links">
+            <a href="#">隱私權政策</a>
+            <a href="#">服務條款</a>
+            <a href="#">聯絡我們</a>
+            <a href="#">常見問題 (FAQ)</a>
+        </div>
+    </footer>
+
+</body>
+</html>
